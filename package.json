@@ -38,7 +38,7 @@
   "devDependencies": {
     "benchmark": "^2.0.0",
     "cli-table2": "^0.2.0",
-    "codecov": "^2.0.2",
+    "codecov": "^3.8.3",
     "covert": "^1.1.0",
     "eslint": "^3.12.1",
     "eslint-config-standard": "^6.2.1",
